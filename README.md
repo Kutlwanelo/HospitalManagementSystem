@@ -1,6 +1,6 @@
 # 🏥 Hospital Management System
 
-A full-stack web application for managing hospital operations, appointments, and patient records. This system features Role-Based Access Control (RBAC) for Administrators, Doctors, and Patients, ensuring secure and streamlined workflows.
+A full-stack web application for managing hospital operations, appointments, and patient records. This system features Role-Based Access Control (RBAC) for Administrators, Doctors, and Patients, ensuring secure and streamlined workflows. (Updated version, transitioning from PHP to C#)
 
 ## 🚀 Features
 
